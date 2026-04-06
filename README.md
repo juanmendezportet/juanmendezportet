@@ -8,11 +8,14 @@ I build tools that automate financial analysis, streamline business operations, 
 
 ### Featured Projects
 
+> Live demos are hosted on free-tier services and may take 30–60 seconds to load on first visit.
+
 <table>
 <tr>
 <td width="50%">
 
-**[DCF Valuation Engine](https://github.com/juanmendezportet/upwork-portfolio/tree/main/dcf-valuation-engine)**
+**[DCF Valuation Engine](https://github.com/juanmendezportet/upwork-portfolio/tree/main/dcf-valuation-engine)** · [Live Demo](https://upwork-portfolio-qu7oprpmicztwa9a5cbjlw.streamlit.app)
+
 Automated DCF modeling with 5-year projections, WACC build-up, sensitivity analysis, and Excel export.
 
 `Streamlit` `Plotly` `Pandas` `XlsxWriter`
@@ -20,7 +23,8 @@ Automated DCF modeling with 5-year projections, WACC build-up, sensitivity analy
 </td>
 <td width="50%">
 
-**[Fund Portfolio Tracker](https://github.com/juanmendezportet/upwork-portfolio/tree/main/fund-portfolio-tracker)**
+**[Fund Portfolio Tracker](https://github.com/juanmendezportet/upwork-portfolio/tree/main/fund-portfolio-tracker)** · [Live Demo](https://upwork-portfolio-eycopmafrhmgk5ygwvjsbn.streamlit.app)
+
 VC/PE fund dashboard — IRR (XIRR), TVPI, DPI, J-curve visualization, and scenario modeling.
 
 `Streamlit` `Plotly` `SciPy` `Pandas`
@@ -30,7 +34,8 @@ VC/PE fund dashboard — IRR (XIRR), TVPI, DPI, J-curve visualization, and scena
 <tr>
 <td width="50%">
 
-**[Financial Statement Analyzer](https://github.com/juanmendezportet/upwork-portfolio/tree/main/financial-statement-analyzer)**
+**[Financial Statement Analyzer](https://github.com/juanmendezportet/upwork-portfolio/tree/main/financial-statement-analyzer)** · [Live Demo](https://upwork-portfolio-gq3yqt85mlz8ky8tcu6gbn.streamlit.app)
+
 Auto-detect financials from Excel, calculate 20+ ratios, score company health, and export analysis.
 
 `Streamlit` `RapidFuzz` `Plotly` `Pandas`
@@ -38,17 +43,19 @@ Auto-detect financials from Excel, calculate 20+ ratios, score company health, a
 </td>
 <td width="50%">
 
-**[Accountability Dashboard](https://github.com/juanmendezportet/upwork-portfolio/tree/main/accountability-dashboard)**
+**[Accountability Dashboard](https://github.com/juanmendezportet/upwork-portfolio/tree/main/accountability-dashboard)** · [Live Demo](https://worthy-communication-production.up.railway.app)
+
 Goal & habit tracker with GitHub-style heatmaps, streaks, weekly analytics, and report exports.
 
-`Streamlit` `Plotly` `Pandas`
+`FastAPI` `Plotly` `JavaScript`
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-**[WhatsApp Order Bot](https://github.com/juanmendezportet/upwork-portfolio/tree/main/whatsapp-order-bot)**
+**[WhatsApp Order Bot](https://github.com/juanmendezportet/upwork-portfolio/tree/main/whatsapp-order-bot)** · [Live Demo](https://upwork-portfolio-3.onrender.com)
+
 Conversational ordering system with fuzzy matching, cart management, and admin dashboard with real-time KPIs.
 
 `FastAPI` `SQLite` `Twilio` `Jinja2`
@@ -56,7 +63,8 @@ Conversational ordering system with fuzzy matching, cart management, and admin d
 </td>
 <td width="50%">
 
-**[Lead CRM Pipeline](https://github.com/juanmendezportet/upwork-portfolio/tree/main/lead-crm-pipeline)**
+**[Lead CRM Pipeline](https://github.com/juanmendezportet/upwork-portfolio/tree/main/lead-crm-pipeline)** · [Live Demo](https://upwork-portfolio-6.onrender.com)
+
 Automated lead capture with 5-step follow-up sequences, Kanban pipeline, and management dashboard.
 
 `FastAPI` `SQLite` `Jinja2`
